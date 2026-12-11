@@ -25,7 +25,7 @@ My Random Forest restricts each tree to asking just 2 questions (max_depth=2), s
 ## What I learned
 - Feature importance demonstrated which inputs truly matter. One descriptor (MolLogP) did almost all the work, and the chemistry explains why: oily molecules don't mix with water.
 - Some changes only stick if you save them.
-'df_models.reset_index(drop=True)' didn't change my table until I wrote 'df_models = df_models.reset_index(drop=True)'.
+`df_models.reset_index(drop=True)` didn't change my table until I wrote `df_models = df_models.reset_index(drop=True)`.
 
 ## Tools
 Python, pandas, scikit-learn, matplotlib, Google Colab
